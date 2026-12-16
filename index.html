@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MoveMate | Residential, Commercial &amp; Packing Moving Services</title>
+  <link rel="icon" type="image/webp" href="assets/images/logo.webp" />
+  <meta name="description" content="MoveMate — We Move. You Relax. Trusted residential, apartment, commercial logistics, and packing &amp; haul-away services. Get a free moving quote today." />
+  <meta name="keywords" content="MoveMate, moving company, residential moving, apartment moving, commercial moving, logistics, packing services, haul-away" />
+  <meta property="og:title" content="MoveMate | We Move. You Relax." />
+  <meta property="og:description" content="Professional residential, commercial, and packing &amp; haul-away moving services with transparent pricing." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MovingCompany",
+      "name": "MoveMate",
+      "slogan": "We Move. You Relax.",
+      "description": "Full-service residential, apartment, commercial moving, logistics, packing, and haul-away company.",
+      "url": "https://movemate.example.com",
+      "telephone": "+1-800-555-0199"
+    }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="MoveMate Home">
+        <img src="assets/images/logo.webp" alt="MoveMate Logo - We Move. You Relax." />
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item-dropdown">
+            <a href="services.html" class="nav-link dropdown-toggle">Services &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="services.html" class="dropdown-item">All Moving Services</a></li>
+              <li><a href="residential-moving.html" class="dropdown-item">Residential and Apartment Moving</a></li>
+              <li><a href="commercial-moving.html" class="dropdown-item">Commercial Moving and Logistics</a></li>
+              <li><a href="packing-haul-away.html" class="dropdown-item">Packing and Haul-Away Services</a></li>
+            </ul>
+          </li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="get-quote.html" class="btn btn-primary">Get Quote</a>
+        <button class="mobile-toggle" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="section-badge">Licensed &amp; Insured Movers</span>
+          <h1 class="hero-title">Stress-Free Moving. <span>We Move. You Relax.</span></h1>
+          <p class="hero-text">
+            From cozy apartments and family homes to large-scale commercial logistics and full-service packing, MoveMate delivers punctual, damage-free relocations with transparent upfront pricing.
+          </p>
+          <div class="hero-cta">
+            <a href="get-quote.html" class="btn btn-primary">Get a Free Quote</a>
+            <a href="#services" class="btn btn-outline">Explore Services</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h4>12,500+</h4>
+              <p>Successful Moves</p>
+            </div>
+            <div class="stat-item">
+              <h4>99.4%</h4>
+              <p>On-Time Arrival</p>
+            </div>
+            <div class="stat-item">
+              <h4>4.9/5</h4>
+              <p>Customer Rating</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h3>Book Your Move — Instant Estimate</h3>
+          <p>Enter your From &amp; To locations to get started immediately.</p>
+          <form data-movemate-form>
+            <div class="grid-2" style="gap: 14px;">
+              <div class="form-group">
+                <label class="form-label" for="hero-from">Moving From (City / ZIP)</label>
+                <input id="hero-from" type="text" class="form-control" placeholder="e.g., Austin, TX 78701" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="hero-to">Moving To (City / ZIP)</label>
+                <input id="hero-to" type="text" class="form-control" placeholder="e.g., Dallas, TX 75201" required />
+              </div>
+            </div>
+            <div class="grid-2" style="gap: 14px;">
+              <div class="form-group">
+                <label class="form-label" for="hero-service">Service Type</label>
+                <select id="hero-service" class="form-control" required>
+                  <option value="">Select service...</option>
+                  <option>Residential &amp; Apartment Moving</option>
+                  <option>Commercial Moving &amp; Logistics</option>
+                  <option>Packing &amp; Haul-Away Services</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="hero-date">Move Date</label>
+                <input id="hero-date" type="date" class="form-control" required />
+              </div>
+            </div>
+            <div class="grid-2" style="gap: 14px;">
+              <div class="form-group">
+                <label class="form-label" for="hero-phone">Phone Number</label>
+                <input id="hero-phone" type="tel" class="form-control" placeholder="(555) 123-4567" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="hero-email">Email Address</label>
+                <input id="hero-email" type="email" class="form-control" placeholder="you@example.com" required />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Book Now &amp; Get Free Quote</button>
+            <div class="form-message">Thank you! Your booking request has been received. A MoveMate coordinator will contact you shortly.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Overview with Images -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Our Core Services</span>
+          <h2 class="section-title">Tailored Moving Solutions for Every Need</h2>
+          <p class="section-subtitle">Whether you are relocating across town or coordinating a multi-office commercial transfer, our trained crew handles every detail with care.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card card-img-wrapper">
+            <img src="assets/images/residential-moving.png" alt="Residential and Apartment Moving" class="card-img-top" />
+            <div class="card-body">
+              <h3>Residential &amp; Apartment Moving</h3>
+              <p>Careful handling of furniture, fragile heirlooms, and tight apartment stairwells or elevators—ensuring your home arrives safely.</p>
+              <a href="residential-moving.html" class="card-link">Explore Residential Moving &rarr;</a>
+            </div>
+          </article>
+          <article class="card card-img-wrapper">
+            <img src="assets/images/commercial-moving.png" alt="Commercial Moving and Logistics" class="card-img-top" />
+            <div class="card-body">
+              <h3>Commercial Moving &amp; Logistics</h3>
+              <p>Minimize business downtime with after-hours office relocations, IT equipment transport, and coordinated fleet logistics.</p>
+              <a href="commercial-moving.html" class="card-link">Explore Commercial Moving &rarr;</a>
+            </div>
+          </article>
+          <article class="card card-img-wrapper">
+            <img src="assets/images/packing-services.png" alt="Packing and Haul-Away Services" class="card-img-top" />
+            <div class="card-body">
+              <h3>Packing &amp; Haul-Away Services</h3>
+              <p>Full-service packing with eco-friendly boxes, custom crating, and fast junk or unwanted item haul-away before or after your move.</p>
+              <a href="packing-haul-away.html" class="card-link">Explore Packing &amp; Haul-Away &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose MoveMate -->
+    <section class="section section-alt">
+      <div class="container split-feature">
+        <div>
+          <img src="assets/images/residential-moving.png" alt="MoveMate crew carefully handling living room furniture" class="split-img" />
+        </div>
+        <div>
+          <span class="section-badge">Why Choose MoveMate</span>
+          <h2 class="section-title">Hospitality-Grade Care Meets Precision Logistics</h2>
+          <p style="color: var(--text-muted);">We treat your home and office as if they were our own. Every MoveMate relocation includes:</p>
+          <ul class="check-list">
+            <li><strong>Upfront Written Estimates:</strong> No surprise stair fees, fuel surcharges, or last-minute add-ons.</li>
+            <li><strong>Floor &amp; Doorway Protection:</strong> Neoprene floor runners, banister pads, and quilted furniture blankets on every job.</li>
+            <li><strong>Background-Checked Professionals:</strong> Full-time, uniformed MoveMate employees—never unvetted day labor.</li>
+            <li><strong>GPS-Tracked Modern Fleet:</strong> Clean, air-ride suspension trucks equipped with liftgates and E-track strapping.</li>
+          </ul>
+          <a href="about.html" class="btn btn-secondary">Learn More About Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Simple Process</span>
+          <h2 class="section-title">How MoveMate Works</h2>
+          <p class="section-subtitle">Four straightforward steps from your first quote to settling into your new space.</p>
+        </div>
+        <div class="grid-4">
+          <div class="card">
+            <div class="step-number">1</div>
+            <h3>Request a Quote</h3>
+            <p>Share your move size, dates, and locations online or by phone for a transparent, flat-rate or hourly estimate.</p>
+          </div>
+          <div class="card">
+            <div class="step-number">2</div>
+            <h3>Custom Move Plan</h3>
+            <p>We assign a dedicated move coordinator to schedule your crew, packing supplies, and building access.</p>
+          </div>
+          <div class="card">
+            <div class="step-number">3</div>
+            <h3>Pack &amp; Transport</h3>
+            <p>Our uniformed, background-checked movers wrap, load, and transport your belongings with GPS-tracked trucks.</p>
+          </div>
+          <div class="card">
+            <div class="step-number">4</div>
+            <h3>Unload &amp; Relax</h3>
+            <p>We place every box and piece of furniture in its designated room, reassemble beds, and haul away debris.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Client Stories</span>
+          <h2 class="section-title">Trusted by Families &amp; Businesses</h2>
+          <p class="section-subtitle">See why thousands of customers rate MoveMate 4.9 out of 5 stars.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"MoveMate made our 3-bedroom apartment move effortless. They arrived 10 minutes early, wrapped every piece of furniture, and finished under budget."</p>
+            <div class="testimonial-author">Sarah &amp; David M.</div>
+            <div class="testimonial-role">Residential Move</div>
+          </div>
+          <div class="card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"We relocated 45 workstations over a single weekend with zero IT downtime. Their commercial logistics team was phenomenal."</p>
+            <div class="testimonial-author">Marcus Chen</div>
+            <div class="testimonial-role">Operations Director</div>
+          </div>
+          <div class="card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"The packing &amp; haul-away crew cleared out our garage and packed our entire kitchen in half a day. Worth every penny!"</p>
+            <div class="testimonial-author">Elena Rodriguez</div>
+            <div class="testimonial-role">Packing &amp; Haul-Away</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">FAQ</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Clear answers to the most common questions about booking and preparing for your move.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item active">
+            <button class="faq-question">How far in advance should I book my move? <span>+</span></button>
+            <div class="faq-answer">We recommend booking 2 to 4 weeks in advance, especially during weekends or end-of-month peak dates. However, we also accommodate last-minute and same-week moves whenever fleet capacity allows.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Are my belongings insured during the move? <span>+</span></button>
+            <div class="faq-answer">Yes. MoveMate is fully licensed and insured. Every move includes basic valuation coverage, and we offer comprehensive full-value protection plans for high-value items.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Do you provide packing materials and boxes? <span>+</span></button>
+            <div class="faq-answer">Absolutely. Through our Packing &amp; Haul-Away service, we supply heavy-duty boxes, wardrobe cartons, bubble wrap, and furniture blankets—and we can pack your entire home for you.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Are there any hidden fees or surprise charges? <span>+</span></button>
+            <div class="faq-answer">Never. Your written MoveMate quote clearly outlines labor, truck, fuel, and any requested packing or stair/elevator considerations upfront.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Ready for a Smooth, Worry-Free Move?</h2>
+          <p>Lock in your preferred moving date today with zero hidden fees and 5-star service.</p>
+          <a href="get-quote.html" class="btn btn-white">Get Your Free Quote Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/logo.webp" alt="MoveMate Logo" style="height: 48px; background: #fff; padding: 6px 10px; border-radius: 8px;" />
+          <p>MoveMate delivers reliable residential, commercial, and packing &amp; haul-away services. We Move. You Relax.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="X (Twitter)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="get-quote.html">Get Quote</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="residential-moving.html">Residential &amp; Apartment Moving</a></li>
+            <li><a href="commercial-moving.html">Commercial Moving &amp; Logistics</a></li>
+            <li><a href="packing-haul-away.html">Packing &amp; Haul-Away Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact Info</h4>
+          <ul class="footer-links">
+            <li>Phone: (800) 555-0199</li>
+            <li>Email: hello@movemate.com</li>
+            <li>Hours: Mon–Sat, 7am – 8pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 MoveMate. All rights reserved.</p>
+        <p>Licensed &amp; Insured Moving Professionals</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
